@@ -104,8 +104,9 @@ Sunday                   373 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               24 mins             █████████████████████░░░░   83.85 % 
-JSON                     4 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
+TypeScript               24 mins             █████████████████████░░░░   83.75 % 
+JSON                     4 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
 
 🔥 Editors: 
 VS Code                  28 mins             █████████████████████████   100.00 % 
@@ -123,17 +124,17 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               24 repos            ███████░░░░░░░░░░░░░░░░░░   27.27 % 
-PHP                      12 repos            ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-Vue                      4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+TypeScript               23 repos            ███████░░░░░░░░░░░░░░░░░░   26.74 % 
+Python                   5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+Vue                      4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.49 % 
+MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 ```
 
 
 
 
- Last Updated on 05/12/2026 05:32:17 UTC
+ Last Updated on 06/12/2026 05:09:21 UTC
 <!--END_SECTION:waka-->
 
 <hr>
