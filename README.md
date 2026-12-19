@@ -104,17 +104,17 @@ Sunday                   373 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Rust                     33 mins             ██████████░░░░░░░░░░░░░░░   39.00 % 
-JavaScript               26 mins             ████████░░░░░░░░░░░░░░░░░   31.26 % 
-Batchfile                14 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-Git Config               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
-TOML                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+Rust                     33 mins             ████████████░░░░░░░░░░░░░   47.12 % 
+JavaScript               26 mins             █████████░░░░░░░░░░░░░░░░   37.78 % 
+Git Config               4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+TOML                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 
 🔥 Editors: 
-VS Code                  1 hr 25 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 11 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 25 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 11 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -136,7 +136,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 03:30:43 UTC
+ Last Updated on 19/12/2026 03:25:15 UTC
 <!--END_SECTION:waka-->
 
 <hr>
