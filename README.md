@@ -1,5 +1,5 @@
 # Hi there 👋
-i'm Fredo, a graduated CS student with interest of playing role as Backend Developer or Full Stack Developer
+i'm Fredo, a graduated CS student that love turning "manual" to "magical" and test how they break so you don't have to.
 
 ![visitor](https://visitor-badge.laobi.icu/badge?page_id=Fredo-Ronan.Fredo-Ronan)
 <base target="_blank">
