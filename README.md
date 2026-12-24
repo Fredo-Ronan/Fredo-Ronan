@@ -71,7 +71,7 @@ i'm Fredo, a graduated CS student that love turning "manual" to "magical" and te
 <!-- [![Fredo's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Fredo-Ronan&theme=github-compact)](https://github.com/Fredo-Ronan/github-readme-activity-graph) -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C172%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C173%20hrs%202%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2010%20mins-blue?style=flat)
 
@@ -80,21 +80,21 @@ i'm Fredo, a graduated CS student that love turning "manual" to "magical" and te
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                465 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
-🌆 Daytime                1125 commits        █████████░░░░░░░░░░░░░░░░   37.82 % 
-🌃 Evening                1154 commits        ██████████░░░░░░░░░░░░░░░   38.79 % 
+🌞 Morning                465 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+🌆 Daytime                1125 commits        █████████░░░░░░░░░░░░░░░░   37.80 % 
+🌃 Evening                1155 commits        ██████████░░░░░░░░░░░░░░░   38.81 % 
 🌙 Night                  231 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
-Tuesday                  387 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
-Wednesday                401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+Monday                   401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Tuesday                  387 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Wednesday                402 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
 Thursday                 463 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
 Friday                   452 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
-Saturday                 495 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
-Sunday                   376 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.64 % 
+Saturday                 495 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
+Sunday                   376 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
 ```
 
 
@@ -104,14 +104,17 @@ Sunday                   376 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-JavaScript               26 mins             ██████████████░░░░░░░░░░░   54.35 % 
-Vue                      22 mins             ███████████░░░░░░░░░░░░░░   45.65 % 
+Vue                      40 mins             ███████████░░░░░░░░░░░░░░   45.58 % 
+JavaScript               27 mins             ████████░░░░░░░░░░░░░░░░░   31.23 % 
+JSON                     17 mins             █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
+Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
 
 🔥 Editors: 
-VS Code                  49 mins             █████████████████████████   100.00 % 
+VS Code                  1 hr 27 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  49 mins             █████████████████████████   100.00 % 
+Windows                  1 hr 27 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -133,7 +136,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 04:18:45 UTC
+ Last Updated on 24/12/2026 04:25:49 UTC
 <!--END_SECTION:waka-->
 
 <hr>
