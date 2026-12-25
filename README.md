@@ -71,7 +71,7 @@ i'm Fredo, a graduated CS student that love turning "manual" to "magical" and te
 <!-- [![Fredo's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Fredo-Ronan&theme=github-compact)](https://github.com/Fredo-Ronan/github-readme-activity-graph) -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C173%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C173%20hrs%2041%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2010%20mins-blue?style=flat)
 
@@ -104,17 +104,17 @@ Sunday                   376 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Vue                      40 mins             ███████████░░░░░░░░░░░░░░   45.58 % 
-JavaScript               27 mins             ████████░░░░░░░░░░░░░░░░░   31.23 % 
-JSON                     17 mins             █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
-Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+Vue                      1 hr 4 mins         ████████████████░░░░░░░░░   64.09 % 
+JSON                     17 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
+JavaScript               15 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.43 % 
+Git Config               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
 
 🔥 Editors: 
-VS Code                  1 hr 27 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 40 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 27 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 40 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -136,7 +136,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 04:25:49 UTC
+ Last Updated on 25/12/2026 04:03:45 UTC
 <!--END_SECTION:waka-->
 
 <hr>
